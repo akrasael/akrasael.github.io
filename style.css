@@ -70,6 +70,22 @@ main {
   line-height: 1.6;
 }
 
+.contact {
+  font-style: normal;
+}
+
+.contact div {
+  display: flex;
+  align-items: center;
+  gap: .5em;
+}
+
+.contact svg {
+  width: 1.1em;
+  height: 1.1em;
+  flex: none;
+}
+
 h2 {
   font-size: 1.17em;
   margin: 1em 0;
