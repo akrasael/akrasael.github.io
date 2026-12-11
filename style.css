@@ -1,0 +1,104 @@
+:root {
+  color-scheme: light dark;
+  --paper: #fff;
+  --ink: #444;
+  --heading: #222;
+  --link: #3273dc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #01242e;
+    --ink: #ddd;
+    --heading: #eee;
+    --link: #8cc2dd;
+  }
+}
+
+body {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 20px;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.5 Verdana, sans-serif;
+  overflow-wrap: break-word;
+}
+
+.site-title {
+  margin: 0;
+  padding-block-start: 1rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.site-title a,
+h1,
+h2 {
+  color: var(--heading);
+}
+
+.site-title a:hover {
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  margin: 1em 0;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+main {
+  line-height: 1.6;
+}
+
+h2 {
+  font-size: 1.17em;
+  margin: 1em 0;
+}
+
+.quotation {
+  margin: 1.5em 0;
+  padding-inline-start: 1.25em;
+  border-inline-start: 2px solid #999;
+}
+
+.quotation blockquote,
+.quotation p {
+  margin: 0;
+}
+
+.quotation figcaption {
+  margin-block-start: .5em;
+  font-size: .9em;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: 20px;
+  padding: 4px 8px;
+  background: var(--paper);
+  transform: translateY(-150%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
