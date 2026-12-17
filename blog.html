@@ -9,7 +9,7 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header>
-    <p class="site-title"><a href="index.html">Kevin Haagensen Strömberg</a></p>
+    <h1 class="site-title"><a href="index.html">Kevin Haagensen Strömberg</a></h1>
     <nav aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="mathematics.html">Mathematics</a>
@@ -17,14 +17,34 @@
       <a href="blog.html" aria-current="page">Blog</a>
     </nav>
   </header>
-  <main id="main">
-    <h1>Blog</h1>
+  <main id="main" aria-label="Blog">
+    <input type="search" id="post-search" placeholder="Search..." aria-label="Search blog posts" hidden>
     <ul class="blog-posts">
       <li>
         <time datetime="2026-12-17">17 Dec, 2026</time>
         <a lang="sv" href="ingen-kan-legitimt-representera-sverige-pa-imo/">Ingen kan legitimt representera Sverige på IMO</a>
       </li>
     </ul>
+    <p id="no-posts" role="status" hidden>No posts found.</p>
   </main>
+  <script>
+    const search = document.getElementById('post-search');
+    const posts = document.querySelectorAll('.blog-posts li');
+    const noPosts = document.getElementById('no-posts');
+
+    function filterPosts() {
+      const query = search.value.trim().toLowerCase();
+      let matches = 0;
+      for (const post of posts) {
+        post.hidden = !post.textContent.toLowerCase().includes(query);
+        if (!post.hidden) matches++;
+      }
+      noPosts.hidden = matches > 0;
+    }
+
+    search.hidden = false;
+    search.addEventListener('input', filterPosts);
+    window.addEventListener('pageshow', filterPosts);
+  </script>
 </body>
 </html>
