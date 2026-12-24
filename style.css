@@ -122,13 +122,6 @@ article h1 {
   margin-block: .67em;
 }
 
-article img {
-  display: block;
-  max-width: 100%;
-  height: auto;
-  margin: 1.5em auto;
-}
-
 .contact {
   font-style: normal;
 }
