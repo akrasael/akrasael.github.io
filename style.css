@@ -143,22 +143,6 @@ h2 {
   margin: 1em 0;
 }
 
-.quotation {
-  margin: 1.5em 0;
-  padding-inline-start: 1.25em;
-  border-inline-start: 2px solid #999;
-}
-
-.quotation blockquote,
-.quotation p {
-  margin: 0;
-}
-
-.quotation figcaption {
-  margin-block-start: .5em;
-  font-size: .9em;
-}
-
 .skip-link {
   position: absolute;
   top: 0;
